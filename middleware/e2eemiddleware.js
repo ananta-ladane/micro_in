@@ -1,6 +1,6 @@
 
 const { getSessionKey } = require("../utils/sessionstore");
-const decryptData = require("../utils/decryptData");
+const decryptData = require("../utils/decryptdata");
 
 const e2eemiddleware = (req, res, next) => {
     try {

@@ -2,7 +2,7 @@ const crypto = require("crypto");
 
 const { generateKeyPair, deriveAESKey} = require("../utils/keyExchange");
 
-const { saveSession } = require("../utils/sessionStore");
+const { saveSession } = require("../utils/sessionstore");
 
 
 exports.createSession = (req, res) => {

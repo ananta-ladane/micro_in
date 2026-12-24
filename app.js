@@ -7,6 +7,7 @@ const app = express();
 const router = require('./router/router');
 const bodyParser = require('body-parser');
 const mongoconnect = require("./utils/database").mongoconnect;
+const cors = require("cors");
 
 
 

@@ -4,7 +4,7 @@ const { generateECDHKeys, calculateSharedSecret } = require("../utils/keyexchnag
 
 const { deriveAESKey } = require("../utils/encryption");
 
-const { saveSession } = require("../utils/sessionStore");
+const { saveSession } = require("../utils/sessionstore");
 
 exports.handshake = async (req, res) => {
 

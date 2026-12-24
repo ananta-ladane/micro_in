@@ -4,10 +4,10 @@ const Relationship = require("../model/investore_company_relatonship_opertion").
 
 exports.insertdata = (req, res) => {
 
-    let Relationship = new Relationship();
+    let relationship = new Relationship();
 
 
-    let data = Relationship.indertdata();
+    let data = relationship.indertdata();
 
     data.then((success) => {
         console.log(success)
@@ -19,9 +19,9 @@ exports.insertdata = (req, res) => {
 
 exports.searchdata = (req, res) => {
 
-    let Relationship = new Relationship();
+    let relationship = new Relationship();
 
-    let data = Relationship.findedata();
+    let data = relationship.findedata();
 
     data.then((success) => {
         console.log(success)

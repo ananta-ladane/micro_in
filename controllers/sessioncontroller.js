@@ -1,6 +1,6 @@
 const crypto = require("crypto");
 
-const { generateKeyPair, deriveAESKey} = require("../utils/keyExchange");
+const { generateKeyPair, deriveAESKey} = require("../utils/keyexchange");
 
 const { saveSession } = require("../utils/sessionstore");
 

@@ -1,30 +1,35 @@
 const sessions = new Map();
 
-const saveSession = (sessionId, aesKey) => {
+function saveSession(sessionId, aesKey) {
 
     sessions.set(sessionId, {
         aesKey,
-        expiresAt: Date.now() + 10 * 60 * 1000
+        expiresAt: Date.now() + 30 * 60 * 1000
     });
+}
 
-};
-
-const getSessionKey = (sessionId) => {
+function getSessionKey(sessionId) {
 
     const session = sessions.get(sessionId);
 
     if (!session) {
-        return null;
+        throw new Error("Invalid session");
     }
 
     if (Date.now() > session.expiresAt) {
-
         sessions.delete(sessionId);
-
-        return null;
+        throw new Error("Session expired");
     }
 
     return session.aesKey;
-};
+}
 
-module.exports = {saveSession, getSessionKey};
+function deleteSession(sessionId) {
+    sessions.delete(sessionId);
+}
+
+module.exports = {
+    saveSession,
+    getSessionKey,
+    deleteSession
+};

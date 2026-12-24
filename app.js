@@ -10,11 +10,11 @@ const mongoconnect = require("./utils/database").mongoconnect;
 
 
 
-// app.use(cors({
-//     origin: ["http://localhost:5173"],
-//     methods: ["GET", "POST", "PUT", "DELETE"],
-//     allowedHeaders: ["Content-Type","Authorization","x-session-id"]
-// }));
+app.use(cors({
+    origin: ["http://localhost:5173"],
+    methods: ["GET", "POST", "PUT", "DELETE"],
+    allowedHeaders: ["Content-Type","Authorization","x-session-id"]
+}));
 
 
 
